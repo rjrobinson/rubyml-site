@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruby ML: Zero to Hero | Machine Learning for Rails Developers</title>
+    <meta name="description" content="Add ML features to your Rails app without learning Python. Free video course for Ruby developers.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ruby ML: Zero to Hero">
+    <meta property="og:description" content="Add ML features to your Rails app without learning Python.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rubyml.com">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ruby ML: Zero to Hero">
+    <meta name="twitter:description" content="Add ML features to your Rails app without learning Python.">
+
+    <!-- Favicon (Ruby red) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-badge">Free Module Available</div>
+            <h1>Add ML to Your Rails App<br><span class="highlight">Without Learning Python</span></h1>
+            <p class="hero-subtitle">
+                Semantic search. Recommendations. Classification.
+                Build production ML features using Ruby gems you can add to your Gemfile today.
+            </p>
+            <div class="hero-cta">
+                <a href="#watch" class="btn btn-primary">Watch Free Module</a>
+                <a href="#notify" class="btn btn-secondary">Get Full Course Updates</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- The Problem -->
+    <section class="section problem">
+        <div class="container">
+            <h2>Sound Familiar?</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">🐍</div>
+                    <p>"I want to add smart features, but I don't want to learn Python just for this."</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🏗️</div>
+                    <p>"Setting up a Python microservice feels like overkill for one feature."</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🤔</div>
+                    <p>"I know Ruby can do ML, but I don't know where to start."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Secret -->
+    <section class="section secret">
+        <div class="container">
+            <h2>The Secret Python Devs Don't Tell You</h2>
+            <div class="secret-content">
+                <div class="secret-diagram">
+                    <pre>
+┌─────────────────────────────────┐
+│       Your Rails App            │
+├─────────────────────────────────┤
+│    Ruby Gem (torch-rb, etc.)    │
+├─────────────────────────────────┤
+│     FFI/Rice Binding Layer      │
+├─────────────────────────────────┤
+│  C++ Library (LibTorch, etc.)   │
+│  ← Same code Python uses! →     │
+└─────────────────────────────────┘
+                    </pre>
+                </div>
+                <div class="secret-text">
+                    <p class="big">Ruby ML gems wrap the <strong>exact same C++ libraries</strong> as Python.</p>
+                    <p>When you call <code>Torch.tensor([1,2,3])</code> in Ruby, you're running the same compiled code as <code>torch.tensor([1,2,3])</code> in Python.</p>
+                    <p><strong>Same math. Same performance. Your existing stack.</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You'll Learn -->
+    <section class="section learn">
+        <div class="container">
+            <h2>What You'll Build</h2>
+            <div class="learn-grid">
+                <div class="learn-card">
+                    <div class="learn-icon">🔍</div>
+                    <h3>Semantic Search</h3>
+                    <p>Find content by meaning, not just keywords. "web frameworks" matches "Rails tutorial".</p>
+                </div>
+                <div class="learn-card">
+                    <div class="learn-icon">🎯</div>
+                    <h3>Recommendations</h3>
+                    <p>"Users who liked this also liked..." — powered by ML, served from Rails.</p>
+                </div>
+                <div class="learn-card">
+                    <div class="learn-icon">🏷️</div>
+                    <h3>Auto-Classification</h3>
+                    <p>Categorize content, detect spam, route support tickets — automatically.</p>
+                </div>
+                <div class="learn-card">
+                    <div class="learn-icon">📈</div>
+                    <h3>Forecasting</h3>
+                    <p>Predict demand, detect anomalies, forecast metrics with Prophet.</p>
+                </div>
+                <div class="learn-card">
+                    <div class="learn-icon">🤖</div>
+                    <h3>LLM Integration</h3>
+                    <p>RAG pipelines, embeddings, and production LLM patterns in Rails.</p>
+                </div>
+                <div class="learn-card">
+                    <div class="learn-icon">🚀</div>
+                    <h3>Production Patterns</h3>
+                    <p>Background jobs, caching, monitoring — ML that ships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Module -->
+    <section id="watch" class="section watch">
+        <div class="container">
+            <h2>Start Free: Module 1</h2>
+            <p class="section-subtitle">3.5 hours of content. Build a working spam classifier in Rails.</p>
+
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <span class="play-icon">▶</span>
+                        <span class="duration">50 min</span>
+                    </div>
+                    <h4>1.1 The Ruby ML Landscape</h4>
+                    <p>Which gems to use for what. The honest Ruby vs Python tradeoffs.</p>
+                    <a href="#" class="video-link">Watch on YouTube →</a>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <span class="play-icon">▶</span>
+                        <span class="duration">70 min</span>
+                    </div>
+                    <h4>1.2 Environment Setup</h4>
+                    <p>Get your machine ready. macOS, Linux, Docker — we've got you.</p>
+                    <a href="#" class="video-link">Watch on YouTube →</a>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <span class="play-icon">▶</span>
+                        <span class="duration">90 min</span>
+                    </div>
+                    <h4>1.3 Your First ML Pipeline</h4>
+                    <p>Build a spam classifier. Train it. Ship it in Rails.</p>
+                    <a href="#" class="video-link">Watch on YouTube →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Course -->
+    <section class="section course">
+        <div class="container">
+            <h2>The Full Course: 12 Modules</h2>
+            <p class="section-subtitle">~40 hours of practical, production-focused content.</p>
+
+            <div class="module-list">
+                <div class="module-item free">
+                    <span class="module-number">1</span>
+                    <span class="module-title">Foundations & Environment</span>
+                    <span class="module-badge">Free</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">2</span>
+                    <span class="module-title">Data Manipulation (Rover & Numo)</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">3</span>
+                    <span class="module-title">Classical ML with Rumale</span>
+                </div>
+                <div class="module-item highlight">
+                    <span class="module-number">4</span>
+                    <span class="module-title">Vector Embeddings & Semantic Search</span>
+                    <span class="module-badge hot">Popular</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">5</span>
+                    <span class="module-title">Natural Language Processing</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">6</span>
+                    <span class="module-title">Time Series & Forecasting</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">7</span>
+                    <span class="module-title">Anomaly Detection</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">8</span>
+                    <span class="module-title">Recommendation Systems</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">9</span>
+                    <span class="module-title">Deep Learning with Torch.rb</span>
+                </div>
+                <div class="module-item highlight">
+                    <span class="module-number">10</span>
+                    <span class="module-title">LLM Integration & RAG</span>
+                    <span class="module-badge hot">Popular</span>
+                </div>
+                <div class="module-item highlight">
+                    <span class="module-number">11</span>
+                    <span class="module-title">Production Infrastructure</span>
+                    <span class="module-badge hot">Popular</span>
+                </div>
+                <div class="module-item">
+                    <span class="module-number">12</span>
+                    <span class="module-title">Capstone: Intelligent Content Platform</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email Signup -->
+    <section id="notify" class="section signup">
+        <div class="container">
+            <div class="signup-box">
+                <h2>Get Notified When the Full Course Launches</h2>
+                <p>Join Ruby developers who want to add ML features without the Python detour.</p>
+
+                <!-- Formspree form - replace YOUR_FORM_ID with actual ID -->
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="signup-form">
+                    <input type="email" name="email" placeholder="you@example.com" required>
+                    <button type="submit" class="btn btn-primary">Notify Me</button>
+                </form>
+                <p class="signup-note">No spam. Just launch updates and occasional Ruby ML tips.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about">
+        <div class="container">
+            <h2>Who's Behind This?</h2>
+            <div class="about-content">
+                <div class="about-avatar">
+                    <!-- Replace with your photo -->
+                    <div class="avatar-placeholder">👤</div>
+                </div>
+                <div class="about-text">
+                    <p>Hi, I'm <strong>[Your Name]</strong>. I've been building Rails apps for [X] years and got tired of the "just use Python" advice every time I wanted to add ML features.</p>
+                    <p>So I learned Ruby ML, built production features with it, and now I'm sharing what works.</p>
+                    <p>This course is practical, Rails-first, and honest about tradeoffs. No PhD required.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Ruby ML: Zero to Hero</p>
+            <p class="footer-links">
+                <a href="#">YouTube</a> ·
+                <a href="#">GitHub</a> ·
+                <a href="#">Twitter</a>
+            </p>
+            <p class="footer-copy">© 2025. Made with 💎 and ☕</p>
+        </div>
+    </footer>
+
+    <!-- Simple Analytics (optional - privacy-friendly) -->
+    <!-- <script async defer src="https://sa.rubyml.com/latest.js"></script> -->
+</body>
+</html>
